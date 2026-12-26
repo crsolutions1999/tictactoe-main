@@ -1,0 +1,7 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY train.py app.py ./
+RUN python train.py
+CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]
