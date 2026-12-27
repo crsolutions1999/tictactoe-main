@@ -7,7 +7,7 @@ from flask import Flask, jsonify, request
 
 from train import COLS, move, winner
 
-MISTAKE_RATE = 0# 0 = unbeatable, 1 = completely random
+MISTAKE_RATE = 0  # 0 = never play a random move, 1 = completely random
 
 model = joblib.load("tictactoe_tree.joblib")
 app = Flask(__name__)
