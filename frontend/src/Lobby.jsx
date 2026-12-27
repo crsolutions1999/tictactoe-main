@@ -82,7 +82,7 @@ export default function Lobby({ user, onLogout }) {
       {selected && <Game game={selected} userId={user.userId} act={act} />}
 
       <h2>Your games</h2>
-      {games.length === 0 && <p>No games yet. Challenge someone above.</p>}
+      {games.length === 0 && <p>No games yet. Play the computer or challenge someone above.</p>}
       <ul>
         {games.map((g) => (
           <li key={g.id}>
