@@ -1,8 +1,7 @@
 import Constants from "expo-constants";
 
-// The phone can't use "localhost" (that's the phone itself). Expo already knows
-// your computer's IP, so reuse it. To set it by hand: "http://192.168.1.10:5217"
-export const SERVER = "http://192.168.29.127:5217";
+// Backend address
+export const SERVER = "https://54-90-73-0.sslip.io";
 
 export async function api(path, { token, body, method = body ? "POST" : "GET" } = {}) {
   const headers = {};
