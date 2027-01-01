@@ -1,7 +1,5 @@
-
-
 // Backend address
-export const SERVER = import.meta.env.DEV ? "http://192.168.29.127:5217" : "https://13-222-37-235.sslip.io";
+export const SERVER = import.meta.env.DEV ? "http://192.168.29.127:5217" : "https://54-90-73-0.sslip.io";
 
 // One helper for every call to the backend
 export async function api(path, { token, body, method = body ? "POST" : "GET" } = {}) {
